@@ -4,9 +4,7 @@ UOL Mais Downloader é um software escrito em Python 2, logo, é necessário que
 
 Se você vir uma mensagem como `/usr/bin/python` isto significa que o Python está instalado em seu SO. Agora, se a mensagem que você vê é como essa: `/usr/bin/which: no python in (/usr/lib64/ccache:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/bin:/sbin:/home/user/.local/bin:/home/user/bin)` isto significa que você
 
-* Caso você tenha o Python instalado, pule para a próxima etapa. Caso não, execute como root:
-
-`# yum install python -y`
+* Caso você tenha o Python instalado, pule para a próxima etapa. Caso não, execute como root: `# yum install python -y`
 
 É muito improvável que você não possua o Python instalado por default, no entanto, isto pode acontecer em instalações mínimas.
 
