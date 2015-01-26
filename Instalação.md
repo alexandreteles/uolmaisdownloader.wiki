@@ -16,4 +16,4 @@ Se você vir uma mensagem como `/usr/bin/python` isto significa que o Python est
 
 * Entre no diretório no qual você extraiu a aplicação usando `cd` e então teste o funcionamento executando `./downloader.py --versao` ou `./downloader.py --help`
 
-Para aprender a usar a aplicação, prossiga para a página de [uso do aplicativo]().
+Para aprender a usar a aplicação, prossiga para a página de [uso do aplicativo](https://github.com/alexandreteles/uolmaisdownloader/wiki/Uso-do-Aplicativo).
