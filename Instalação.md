@@ -8,7 +8,9 @@ Se você vir uma mensagem como `/usr/bin/python` isto significa que o Python est
 
 É muito improvável que você não possua o Python instalado por default, no entanto, isto pode acontecer em instalações mínimas.
 
-* Instale as dependências executando como root: `# pip install beautifulsoup4 && pip install pexpect` ou `# easy_install beautifulsoup4 && easy_install pexpect`
+* Instale os módulos necessários executando como root: `# yum install python-pip` e em sequência `# pip install beautifulsoup4 && pip install pexpect`
+
+* Instale o aria2, executando como root: `yum install aria2`
 
 * Baixe a última versão do aplicativo em: [https://github.com/alexandreteles/uolmaisdownloader/releases](https://github.com/alexandreteles/uolmaisdownloader/releases) e extraia no diretório de sua escolha usando `unzip` se você baixou o arquivo zipado ou `tar zxvf` se você baixou o container .tar.gz
 
