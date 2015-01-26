@@ -1,0 +1,1 @@
+© Copyright 2015-2016 | Software Lincenciado sob a Licença GLP3
